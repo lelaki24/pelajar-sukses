@@ -1,0 +1,37 @@
+name: pelajar_sukses
+description: Aplikasi manajemen keuangan pribadi untuk pelajar - 100% offline
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  shared_preferences: ^2.3.2
+  fl_chart: ^0.69.0
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter_launcher_icons:
+  image_path: "assets/images/Logo_Pelajar_Sukses.jpg"
+  android: true
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/images/Logo_Pelajar_Sukses.jpg"
+    background_color: "#F5FBED"
+    theme_color: "#89D957"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/Logo_Pelajar_Sukses.jpg
